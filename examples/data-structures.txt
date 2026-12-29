@@ -1,0 +1,6 @@
+# Data structures
+Q: What does len([10, 20, 30]) return?
+A: 3
+
+Q: What is the purpose of a set?
+A: A set stores unique elements and is useful for membership checks.
